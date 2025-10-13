@@ -1,18 +1,18 @@
 import { Routes, Route } from "react-router-dom";
-import LandingPage from "../pages/LandingPage";
-import MenuPage from "../pages/MenuPage";
-import CartPage from "../pages/CartPage";
-import OrderStatusPage from "../pages/OrderStatusPage";
+import LandingPage from "../pages/customer/LandingPage";
+import QRMenuPage from "../pages/customer/QRMenuPage";
+import OrderStatusPage from "../pages/customer/OrderStatusPage";
+import CartPage from "../pages/customer/Cartpage";
+import CheckoutPage from "../pages/customer/CheckoutPage";
 
-const AppRouter = () => {
+export default function AppRouter() {
   return (
     <Routes>
       <Route path="/" element={<LandingPage />} />
-      <Route path="/menu" element={<MenuPage />} />
+      <Route path="/menu" element={<QRMenuPage />} />
       <Route path="/cart" element={<CartPage />} />
-      <Route path="/order-status/:orderId" element={<OrderStatusPage />} />
+      <Route path="/order-status/:id" element={<OrderStatusPage />} />
+      <Route path="/checkout" element={<CheckoutPage />} />
     </Routes>
   );
-};
-
-export default AppRouter;
+}

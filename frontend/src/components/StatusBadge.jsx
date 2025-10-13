@@ -1,1 +1,0 @@
-// Small badge component for order status
