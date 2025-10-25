@@ -10,6 +10,7 @@ const sampleMenu = [
   {
     id: 1,
     name: "Pancakes & Syrup",
+    ingredient: "flow, sugar, mapu Syrup",
     price: 2500,
     category: "Breakfast",
     image: "/videos/pancakess-prep.mp4",
@@ -137,7 +138,7 @@ export default function QRMenuPage() {
 
       {/* Category Overview */}
       {!selectedCategory && (
-        <div className="space-y-10">
+        <div className="space-y-10 ">
           {categories.map((category) => (
             <motion.div
               key={category}
@@ -181,7 +182,10 @@ export default function QRMenuPage() {
                               className="w-10 h-10 object-cover rounded-md"
                             />
                           )}
-                          {meal.name}
+                          <div>
+                            {meal.name}
+                            <p className="text-xs text-gray-400">{meal.ingredient}</p>
+                          </div>
                         </td>
 
                         <td className="py-2 text-blue-400 font-medium">
